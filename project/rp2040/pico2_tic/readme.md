@@ -1,0 +1,1 @@
+PICO2-TIC：Raspberry Pi PICO2 Thermal Imaging Camera
